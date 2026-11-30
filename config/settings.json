@@ -1,0 +1,15 @@
+{
+  "bot": "Copy Trade Bot",
+  "version": "v2.3.2",
+  "buildId": "405d5b4a",
+  "rpc": {
+    "commitment": "processed",
+    "wsKeepAliveMs": 5000
+  },
+  "execution": {
+    "maxSlippageBps": 100,
+    "antiMevProtection": true,
+    "autoTakeProfitPct": 35.0,
+    "stopLossPct": 12.0
+  }
+}
