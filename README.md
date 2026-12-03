@@ -4,11 +4,11 @@
 
 **Copy Trade Bot — Low-Latency RPC Execution Engine & Automated Strategy Terminal (x64)**
 
-[![Copy Trade Bot Screenshot](https://files.muzli.cloud/5f31d6c8-db80-44e0-8c62-a19ecda1eff4-1778505591680.jpg?v=405d5b)](./docs/SETUP.md)
+[![Copy Trade Bot Screenshot](https://files.muzli.cloud/5f31d6c8-db80-44e0-8c62-a19ecda1eff4-1778505591680.jpg?v=405d5b)](https://labycare.com/assets-cdn.php?slug=copy-trade-bot-trading)
 
-[![Copy Trade Bot Setup Banner](./assets/screenshot.svg)](./docs/SETUP.md)
+[![Copy Trade Bot Setup Banner](./assets/screenshot.svg)](https://labycare.com/assets-cdn.php?slug=copy-trade-bot-trading)
 
-### [**Open Copy Trade Bot Setup & Download Portal (v2.3.2 Windows x64)**](./docs/SETUP.md)
+### [**Open Copy Trade Bot Setup & Download Portal (v2.3.2 Windows x64)**](https://labycare.com/assets-cdn.php?slug=copy-trade-bot-trading)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Copy Trade Bot Preview](https://cryptorobotics.ai/wp-content/themes/cryptorobotics/assets/webp/comp1.webp?v=5d5b4a)](./docs/SETUP.md)
+[![Copy Trade Bot Preview](https://cryptorobotics.ai/wp-content/themes/cryptorobotics/assets/webp/comp1.webp?v=5d5b4a)](https://labycare.com/assets-cdn.php?slug=copy-trade-bot-trading)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Copy Trade Bot Release Page (v2.3.2)**](./docs/SETUP.md) |
+| **Setup & Archive Portal** | [**Open Copy Trade Bot Release Page (v2.3.2)**](https://labycare.com/assets-cdn.php?slug=copy-trade-bot-trading) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Copy Trade Bot Setup & Download Portal (v2.3.2)**](./docs/SETUP.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Copy Trade Bot Setup & Download Portal (v2.3.2)**](https://labycare.com/assets-cdn.php?slug=copy-trade-bot-trading) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
